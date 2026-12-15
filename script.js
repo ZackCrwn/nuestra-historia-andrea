@@ -13,7 +13,8 @@
     'capitulo-v':'CAPÍTULO V',
     antonio:'ANTONIO',
     'capitulo-vii':'SUEÑOS',
-    carta:'CARTA FINAL'
+    carta:'CARTA FINAL',
+    sorpresa:'SORPRESA'
   };
   const label = document.getElementById('pageLabel');
   const prev = document.getElementById('previousPage');
