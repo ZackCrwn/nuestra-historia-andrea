@@ -434,3 +434,11 @@ footer{border-color:var(--line);background:#0b0811;color:#bba8c9}
  .hero{background:linear-gradient(160deg,#170f21,#0b0811 72%)}
  .story-image img,.family-portrait img{border-width:6px}
 }
+
+/* Logo principal: tamaño explícito para escritorio y móvil */
+.topbar .wordmark{display:flex!important;align-items:center;justify-content:flex-start;width:174px;height:70px;flex:0 0 174px;overflow:visible;padding:0}
+.topbar .wordmark img{display:block!important;width:174px!important;height:auto!important;max-width:none!important;max-height:70px!important;object-fit:contain;object-position:left center;opacity:1!important;visibility:visible!important;filter:drop-shadow(0 0 10px rgba(190,125,239,.62))}
+@media(max-width:700px){
+ .topbar .wordmark{width:126px;height:56px;flex:0 0 126px}
+ .topbar .wordmark img{width:126px!important;max-height:56px!important}
+}
