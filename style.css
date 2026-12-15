@@ -442,3 +442,62 @@ footer{border-color:var(--line);background:#0b0811;color:#bba8c9}
  .topbar .wordmark{width:126px;height:56px;flex:0 0 126px}
  .topbar .wordmark img{width:126px!important;max-height:56px!important}
 }
+
+
+/* MOBILE FIRST · navegación y lectura táctil */
+@media (max-width:700px){
+  html{scroll-padding-top:112px}
+  body{font-size:15px}
+  .topbar{
+    top:3px;height:auto;min-height:66px;padding:6px 14px 9px;
+    display:grid;grid-template-columns:1fr auto;grid-template-rows:48px auto;
+    gap:2px 10px;align-items:center;
+  }
+  .topbar .wordmark{grid-column:1;grid-row:1;width:132px;height:48px;flex:none}
+  .topbar .wordmark img{width:132px!important;max-height:48px!important}
+  .sound-toggle{grid-column:2;grid-row:1;width:42px;height:42px}
+  .topbar nav{
+    grid-column:1/-1;grid-row:2;display:flex;justify-content:flex-start;
+    width:calc(100vw - 28px);max-width:100%;gap:22px;overflow-x:auto;
+    overflow-y:hidden;white-space:nowrap;padding:3px 1px 7px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .topbar nav::-webkit-scrollbar{display:none}
+  .topbar nav a{flex:0 0 auto;font-size:10px;padding:8px 0;min-height:34px}
+  .hero.hero-image-cover{padding:10px 12px 22px;min-height:0}
+  .storybook-spread{width:100%;max-width:520px;gap:10px}
+  .storybook-spread .cover-image,.storybook-spread .andy-page-image{width:100%;height:auto}
+  .intro{padding:76px 10px}
+  .intro:before{top:32px}.intro:after{bottom:32px}
+  .intro h2,.family-section h2,.letter h2{font-size:clamp(34px,9vw,46px)}
+  .contents{padding:62px 0}
+  .contents-heading{margin-bottom:30px;padding-inline:8px}
+  .contents-heading h2{font-size:clamp(34px,9vw,46px)}
+  .contents-list a{grid-template-columns:30px minmax(0,1fr);gap:8px;padding:15px 2px}
+  .contents-list strong{font-size:16px}
+  .chapter{width:calc(100% - 20px);margin:16px auto 28px;padding:42px 17px}
+  .chapter-heading{gap:12px;margin-bottom:25px;padding-bottom:16px}
+  .chapter-heading h2{font-size:clamp(34px,8.7vw,46px)}
+  .chapter-number{font-size:62px}
+  .chapter-layout{gap:26px}
+  .chapter-illustration{position:static;width:min(100%,330px)}
+  .story-text{font-size:15px;line-height:1.85;letter-spacing:0}
+  .story-text p{margin-bottom:1.2em}
+  .story-image img,.family-portrait img{border-width:5px}
+  .story-image figcaption,.image-caption,.family-portrait figcaption{font-size:16px}
+  .family-section{width:calc(100% - 20px);padding:54px 15px;margin:25px auto 35px}
+  .family-intro{font-size:19px}
+  .page-controls{position:sticky;bottom:8px;z-index:70;width:calc(100% - 24px);margin:20px auto;padding:8px;border-radius:16px;backdrop-filter:blur(16px)}
+  .page-controls button{min-height:42px;min-width:44px}
+  footer{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+}
+@media(max-width:380px){
+  .topbar{padding-inline:11px}
+  .topbar nav{width:calc(100vw - 22px);gap:18px}
+  .chapter{padding-inline:14px}
+  .story-text{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
+}
