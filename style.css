@@ -502,18 +502,20 @@ footer{border-color:var(--line);background:#0b0811;color:#bba8c9}
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 
-/* Cuenta regresiva de cumpleaños */
-.birthday-countdown{width:min(100% - 36px,720px);margin:10px auto 8px;padding:28px 22px 24px;text-align:center;border:1px solid rgba(231,190,151,.7);border-radius:22px;background:linear-gradient(145deg,rgba(255,244,235,.96),rgba(245,225,231,.96));color:#51364b;box-shadow:0 12px 36px rgba(47,24,48,.12);position:relative;overflow:hidden}
-.birthday-countdown:before,.birthday-countdown:after{content:"✿";position:absolute;color:#c58ca9;font-size:34px;opacity:.55}.birthday-countdown:before{left:12px;top:8px}.birthday-countdown:after{right:12px;bottom:5px}
-.birthday-kicker{font:600 10px "DM Sans",sans-serif;letter-spacing:2.5px;color:#9b6c89;margin:0 0 9px}
-.birthday-countdown h2{font:500 clamp(27px,5vw,38px) "Cormorant Garamond",serif;margin:0 0 8px;color:#56374f}.birthday-countdown h2 em{color:#b56f98}
-.birthday-message{font:15px/1.55 "DM Sans",sans-serif;max-width:480px;margin:0 auto 18px;color:#71596b}
-.birthday-clock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-width:490px;margin:0 auto 18px}
-.birthday-clock>div{padding:12px 5px 10px;border:1px solid #e5c5d4;border-radius:14px;background:rgba(255,255,255,.62)}
-.birthday-clock strong{display:block;font:600 clamp(25px,6vw,36px) "DM Sans",sans-serif;color:#744b70;font-variant-numeric:tabular-nums}
-.birthday-clock span{display:block;margin-top:4px;font:600 9px "DM Sans",sans-serif;letter-spacing:1.2px;color:#9b7891}
-.birthday-clock .birthday-today{grid-column:1/-1;font:600 36px "Cormorant Garamond",serif;color:#a35f87}
-.birthday-open{display:inline-block;padding:12px 22px;border-radius:99px;background:#704d70;color:#fff4ed;text-decoration:none;font:600 13px "DM Sans",sans-serif;box-shadow:0 4px 0 #52354f}
-.birthday-open:active{transform:translateY(2px);box-shadow:0 2px 0 #52354f}
-.birthday-footnote{margin:15px 0 0;font:italic 14px "Cormorant Garamond",serif;color:#99748e}
-@media(max-width:700px){.birthday-countdown{width:calc(100% - 24px);margin:0 auto 8px;padding:25px 13px 21px}.birthday-clock{gap:6px}.birthday-clock>div{padding:10px 2px}.birthday-clock span{font-size:8px;letter-spacing:.7px}.birthday-message{font-size:13px}}
+
+/* Experiencia unificada: contador y videojuego dentro del diario */
+.birthday-countdown{width:min(100% - 36px,680px);margin:10px auto 0;padding:12px 18px 10px;text-align:center;border-top:1px solid rgba(194,151,174,.55);border-bottom:1px solid rgba(194,151,174,.55);color:#684c63;background:linear-gradient(90deg,transparent,rgba(255,245,242,.66),transparent)}
+.birthday-intro{display:block;font:italic 17px "Cormorant Garamond",serif;color:#8b6682;margin-bottom:7px}
+.birthday-clock{display:flex;align-items:baseline;justify-content:center;gap:clamp(12px,4vw,30px)}
+.birthday-clock>div{display:flex;align-items:baseline;gap:4px}
+.birthday-clock strong{font:600 clamp(18px,4vw,25px) "DM Sans",sans-serif;color:#78536f;font-variant-numeric:tabular-nums}
+.birthday-clock span{font:600 8px "DM Sans",sans-serif;letter-spacing:1px;color:#a1849a}
+.birthday-note{display:block;margin-top:6px;font:12px "DM Sans",sans-serif;color:#987e91}
+.game-section{width:min(100% - 32px,980px);margin:65px auto 75px;padding:0}
+.game-heading{text-align:center;max-width:650px;margin:0 auto 24px}
+.game-heading h2{font:500 clamp(34px,7vw,50px) "Cormorant Garamond",serif;color:var(--ink,#35243c);margin:0 0 8px}
+.game-heading h2 em{color:#a66f98}
+.game-heading>p:last-child{font:15px/1.6 "DM Sans",sans-serif;color:#8a7485}
+.game-frame-wrap{width:min(100%,520px);margin:0 auto;overflow:hidden;border:1px solid rgba(210,174,190,.8);border-radius:22px;background:#291b3b;box-shadow:0 18px 50px rgba(39,22,43,.16)}
+.game-frame-wrap iframe{display:block;width:100%;height: min(850px, 96svh);min-height:650px;border:0;background:#291b3b}
+@media(max-width:700px){.birthday-countdown{width:calc(100% - 24px);margin-top:8px;padding:10px 5px}.birthday-clock{gap:12px}.birthday-clock>div{gap:3px}.birthday-clock strong{font-size:19px}.birthday-clock span{font-size:7px}.birthday-note{font-size:10px}.game-section{width:calc(100% - 20px);margin:48px auto}.game-frame-wrap{border-radius:16px}.game-frame-wrap iframe{height:82svh;min-height:610px}}
