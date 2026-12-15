@@ -30,6 +30,19 @@
         </a>
         <img class="andy-page-image" src="./assets/andy-dedicatoria.png" alt="Imagen original de la dedicatoria para Andy." decoding="async">
       </div>
+      <section class="birthday-countdown" aria-label="Cuenta regresiva para el cumpleaños de Andrea">
+        <p class="birthday-kicker">UN DÍA ESPECIAL SE ACERCA</p>
+        <h2>Feliz casi cumpleaños, <em>Andy</em></h2>
+        <p class="birthday-message" id="birthdayMessage">Preparé este pequeño rincón para ti. Quiero que lo abras el 21 de diciembre.</p>
+        <div class="birthday-clock" id="birthdayClock" aria-live="off">
+          <div><strong id="birthdayDays">--</strong><span>DÍAS</span></div>
+          <div><strong id="birthdayHours">--</strong><span>HORAS</span></div>
+          <div><strong id="birthdayMinutes">--</strong><span>MINUTOS</span></div>
+          <div><strong id="birthdaySeconds">--</strong><span>SEGUNDOS</span></div>
+        </div>
+        <a class="birthday-open" href="./sorpresa.html">Abrir tu sorpresa ♡</a>
+        <p class="birthday-footnote">Con cariño, Isaac.</p>
+      </section>
     </section>
 
     <section class="intro section-shell" id="historia">
@@ -369,6 +382,31 @@
 
   <footer><span>HECHO CON AMOR, PARA ANDREA</span><span>UNA HISTORIA QUE SIGUE ✧</span></footer>
   <div class="page-controls" aria-label="Navegación del libro"><button type="button" id="previousPage" aria-label="Sección anterior">←</button><span id="pageLabel">PORTADA</span><button type="button" id="nextPage" aria-label="Siguiente sección">→</button></div>
+
+<script>
+(function(){
+  const ids=['birthdayDays','birthdayHours','birthdayMinutes','birthdaySeconds'];
+  const msg=document.getElementById('birthdayMessage');
+  const clock=document.getElementById('birthdayClock');
+  if(!clock||!msg)return;
+  const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Mexico_City',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date());
+  const nowParts={};parts.forEach(p=>{if(p.type!=='literal')nowParts[p.type]=Number(p.value)});
+  let year=nowParts.year;
+  if(nowParts.month>12||(nowParts.month===12&&nowParts.day>21))year++;
+  const target=new Date(year+'-12-21T00:00:00-06:00');
+  function tick(){
+    const now=Date.now(),remaining=target.getTime()-now;
+    if(remaining<=0){
+      clock.innerHTML='<div class="birthday-today">21 · 12</div>';
+      msg.textContent='¡Hoy es tu día, Andy! Que este nuevo año de vida te regale cosas bonitas. Feliz cumpleaños.';
+      return;
+    }
+    const values=[Math.floor(remaining/86400000),Math.floor(remaining%86400000/3600000),Math.floor(remaining%3600000/60000),Math.floor(remaining%60000/1000)];
+    ids.forEach((id,i)=>{const el=document.getElementById(id);if(el)el.textContent=String(values[i]).padStart(2,'0')});
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
   <script src="script.js"></script>
 </body>
 </html>
