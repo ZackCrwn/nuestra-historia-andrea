@@ -9,6 +9,7 @@
     'capitulo-ii':'CAPÍTULO II',
     'capitulo-iii':'CAPÍTULO III',
     familia:'NUESTRA FAMILIA',
+    'lo-que-admiro':'LO BONITO',
     'capitulo-iv':'CAPÍTULO IV',
     'capitulo-v':'CAPÍTULO V',
     antonio:'ANTONIO',
