@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 600" role="img" aria-label="Nuestra Historia">
+<defs>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0ff"/><stop offset=".42" stop-color="#dca9ff"/><stop offset="1" stop-color="#8d42c7"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff7ff"/><stop offset="1" stop-color="#dcb5f4"/></linearGradient>
+</defs>
+<g filter="url(#glow)" stroke="url(#violet)" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M278 246 L270 138 Q269 119 288 111 L627 22 Q653 15 659 42 L665 70 Q669 88 650 95 L294 185" fill="none" stroke-width="8"/>
+ <path d="M277 142 L337 127 L374 172 L314 188 Z M395 111 L455 96 L492 141 L432 156 Z M513 81 L573 66 L610 111 L550 126 Z" fill="url(#violet)" stroke="none"/>
+ <path d="M282 246 L280 166 Q280 147 299 142 L645 55 Q665 50 665 72 L664 102 Q664 121 645 126 L288 216" fill="none" stroke-width="7"/>
+ <path d="M290 151 L348 136 L384 179 L326 194 Z M406 122 L464 107 L500 150 L442 165 Z M522 93 L580 78 L616 121 L558 136 Z" fill="url(#violet)" stroke="none"/>
+ <path d="M285 246 L285 177 L655 86 L650 247 Q648 274 622 282 L313 306 Q289 307 285 283 Z" fill="#100d18" stroke-width="7"/>
+ <path d="M455 201 L455 270 Q455 282 467 275 L521 245 Q532 239 520 231 L468 195 Q455 187 455 201Z" fill="url(#violet)" stroke="none"/>
+ <path d="M570 215 C570 190 598 184 608 209 C618 184 647 191 644 216 C641 239 608 261 608 261 S570 237 570 215Z" fill="none" stroke-width="8"/>
+ <path d="M183 355 C114 321 132 264 204 253 C280 240 363 292 428 313 C510 341 594 356 684 316 C758 282 800 229 763 204 C739 188 695 197 665 215" fill="none" stroke-width="8"/>
+ <path d="M182 355 C114 321 132 264 204 253 C280 240 363 292 428 313 C510 341 594 356 684 316 C758 282 800 229 763 204 C739 188 695 197 665 215" fill="none" stroke="#100d18" stroke-width="2" stroke-dasharray="16 15"/>
+ <path d="M132 245 L132 212 M132 212 L132 180 M132 212 L98 212 M132 212 L166 212" stroke="url(#violet)" stroke-width="5"/>
+ <path d="M727 148 L727 119 M727 119 L727 91 M727 119 L699 119 M727 119 L755 119" stroke="url(#violet)" stroke-width="5"/>
+</g>
+<g filter="url(#glow)" fill="url(#type)" font-family="Trebuchet MS,Arial,sans-serif" font-weight="500" font-size="91" letter-spacing="-4">
+ <text x="475" y="422" text-anchor="middle">Nuestra Historia</text>
+</g>
+<g fill="none" stroke="url(#violet)" stroke-width="6" stroke-linecap="round" filter="url(#glow)">
+ <path d="M155 458 Q300 426 426 444"/>
+ <path d="M525 444 Q660 426 795 458"/>
+ <path d="M455 444 C455 415 486 412 500 438 C514 412 545 415 545 444 C545 470 500 495 500 495 S455 470 455 444Z"/>
+</g></svg>
