@@ -416,45 +416,6 @@
   <div class="page-controls" aria-label="Navegación del libro"><button type="button" id="previousPage" aria-label="Sección anterior">←</button><span id="pageLabel">PORTADA</span><button type="button" id="nextPage" aria-label="Siguiente sección">→</button></div>
 
 <script>
-(function(){
-  const ids=['birthdayDays','birthdayHours','birthdayMinutes','birthdaySeconds'];
-  const clock=document.getElementById('birthdayClock');
-  const message=document.getElementById('birthdayMessage');
-  if(!clock)return;
-
-  const mexicoDate=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Mexico_City'}));
-  function getTarget(){
-    const now=new Date();
-    const local=mexicoDate();
-    let year=local.getFullYear();
-    if(local.getMonth()>11||(local.getMonth()===11&&local.getDate()>=22))year++;
-    const localMidnight=new Date(year,11,21,0,0,0,0);
-    return localMidnight.getTime()+(now.getTime()-local.getTime());
-  }
-  function tick(){
-    const local=mexicoDate();
-    const birthdayToday=local.getMonth()===11&&local.getDate()===21;
-    if(birthdayToday){
-      ids.forEach(id=>{const el=document.getElementById(id);if(el)el.textContent='00'});
-      if(message)message.textContent='Hoy celebramos tu vida, Andy. Feliz cumpleaños ♡';
-      return;
-    }
-    const left=getTarget()-Date.now();
-    const v=[
-      Math.floor(left/86400000),
-      Math.floor(left%86400000/3600000),
-      Math.floor(left%3600000/60000),
-      Math.floor(left%60000/1000)
-    ];
-    ids.forEach((id,i)=>{
-      const el=document.getElementById(id);
-      if(el)el.textContent=String(Math.max(0,v[i])).padStart(2,'0');
-    });
-    if(message)message.textContent='21 de diciembre · Una fecha para celebrar tu vida.';
-  }
-  tick();
-  setInterval(tick,1000);
-})();;
 </script>
   <script src="script.js"></script>
 </body>
