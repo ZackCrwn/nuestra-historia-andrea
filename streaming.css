@@ -111,3 +111,8 @@ a:focus-visible,button:focus-visible{outline:2px solid #d6b6f0!important;outline
 .contents-list a strong{font-size:20px!important}
 .page-controls{display:none!important}
 @media(max-width:700px){.story-section{width:calc(100% - 22px)!important;padding:34px 18px!important;margin:24px auto!important}}
+
+/* Final section layout override */
+.story-section{display:block!important;scroll-margin-top:100px!important}
+.story-section .chapter-heading{display:block!important}
+.story-section .chapter-number{display:none!important}
