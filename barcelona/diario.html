@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8edf0"><meta name="description" content="El diario mágico de Andrea: un regalo para acompañar su aventura en Barcelona."><title>El diario mágico de Andrea</title><link rel="stylesheet" href="diario.css?v=46"></head>
+<body><div class="book-shell"><aside class="side-menu" id="side-menu"><div class="menu-brand"><img class="fairy-icon brand-icon" src="assets/flower.png" alt=""><strong>Diario mágico</strong><small>BARCELONA · 2027</small></div><nav class="menu-nav">
+<button class="menu-link active" data-menu-home><span><img class="fairy-icon" src="assets/home.png" alt=""></span> Portada</button>
+<div class="menu-caption">NUESTRA HISTORIA</div><a class="menu-link" data-menu-history href="./historia.html"><span><img class="fairy-icon" src="assets/heart.png" alt=""></span> Había una vez... nosotros</a>
+<div class="menu-caption">EL DIARIO</div><button class="menu-link" data-menu-page="0"><span><img class="fairy-icon" src="assets/heart.png" alt=""></span> Bienvenida</button><button class="menu-link" data-menu-page="1"><span><img class="fairy-icon" src="assets/journal.png" alt=""></span> Índice</button>
+<div class="menu-caption">ORGANIZA TU VIAJE</div><button class="menu-link" data-menu-page="2"><span><img class="fairy-icon" src="assets/checklist.png" alt=""></span> Preparativos</button><button class="menu-link" data-menu-page="3"><span><img class="fairy-icon" src="assets/pie_chart.png" alt=""></span> Presupuesto</button><button class="menu-link" data-menu-panel="savings"><span><img class="fairy-icon" src="assets/moon.png" alt=""></span> Alcancía de viaje</button><button class="menu-link" data-menu-panel="exchange"><span><img class="fairy-icon" src="assets/bar_chart.png" alt=""></span> Euro al día</button>
+<div class="menu-caption">BARCELONA</div><button class="menu-link" data-menu-page="4"><span><img class="fairy-icon" src="assets/compass.png" alt=""></span> Lugares e itinerario</button><button class="menu-link" data-menu-page="5"><span><img class="fairy-icon" src="assets/butterfly.png" alt=""></span> Rincones y descubrimientos</button>
+<div class="menu-caption">RECUERDOS</div><button class="menu-link" data-menu-page="6"><span><img class="fairy-icon" src="assets/envelope.png" alt=""></span> Cartas</button><button class="menu-link" data-menu-page="7"><span><img class="fairy-icon" src="assets/photos.png" alt=""></span> Páginas libres</button><button class="menu-link" data-menu-page="8"><span><img class="fairy-icon" src="assets/star.png" alt=""></span> Al volver</button>
+<div class="menu-caption">AJUSTES</div><button class="menu-link" data-menu-panel="settings"><span><img class="fairy-icon" src="assets/settings.png" alt=""></span> Configuración</button></nav><div class="menu-footer">Un viaje para guardar<br>en el corazón ♡</div></aside><button class="mobile-menu-scrim" id="mobile-menu-scrim" aria-label="Cerrar menú" hidden></button><nav class="mobile-dock" aria-label="Navegación móvil"><button type="button" data-mobile-home class="mobile-dock-item active"><img src="assets/home.png" alt=""><span>Inicio</span></button><button type="button" data-mobile-page="2" class="mobile-dock-item"><img src="assets/suitcase.png" alt=""><span>Preparativos</span></button><button type="button" data-mobile-page="4" class="mobile-dock-item"><img src="assets/compass.png" alt=""><span>Barcelona</span></button><button type="button" data-mobile-page="6" class="mobile-dock-item"><img src="assets/envelope.png" alt=""><span>Recuerdos</span></button><button type="button" id="mobile-more" class="mobile-dock-item"><img src="assets/menu.png" alt=""><span>Más</span></button></nav><header class="topbar"><strong>El diario mágico</strong><span>BARCELONA · FEBRERO 2027</span></header><main class="book">
+<section class="cover" id="cover"><div class="cover-frame cover-image-frame"><img class="cover-inline-image" src="assets/portada-andrea.jpg" alt="El diario mágico de Andrea: Bicha frente a Barcelona al atardecer."><div class="cover-art" aria-hidden="true" hidden>
+<svg viewBox="0 0 260 76" role="img"><g transform="translate(40 38)" fill="#d88eaa" stroke="#a96f8a" stroke-width="1.4"><ellipse cy="-13" rx="8" ry="13"/><ellipse cx="13" rx="8" ry="13" transform="rotate(90 13 0)"/><ellipse cy="13" rx="8" ry="13"/><ellipse cx="-13" rx="8" ry="13" transform="rotate(90 -13 0)"/><circle r="5" fill="#f5d88e" stroke="none"/></g><g transform="translate(130 38)" fill="#d6b9d1" stroke="#987a9c" stroke-width="1.4"><path d="M0 0C-27-34-45-14-20 8C-13 14-6 8 0 0C6 8 13 14 20 8C45-14 27-34 0 0Z"/><path d="M0 0C-20 12-13 34 0 19C13 34 20 12 0 0Z"/><path d="M0 0V27" fill="none" stroke="#987a9c"/></g><g transform="translate(220 38)" fill="#d8b875" stroke="#ad8c52" stroke-width="1.2"><path d="M0-25C3-8 8-3 24 0C8 3 3 8 0 25C-3 8-8 3-24 0C-8-3-3-8 0-25Z"/><circle r="3" fill="#fff4d6" stroke="none"/></g></svg></div><div class="cover-actions"><button class="primary" id="open-book">Descubrir el libro ✧</button></div>
+<div class="outside-essentials" hidden><div class="essentials-grid">
+<button class="essential-link" data-direct-page="2"><span><img class="fairy-icon" src="assets/suitcase.png" alt=""></span><b>Preparativos</b><small>Lista y cosas que llevar</small></button>
+<button class="essential-link" data-direct-page="3"><span><img class="fairy-icon" src="assets/bar_chart.png" alt=""></span><b>Presupuesto</b><small>Controla tus gastos en euros</small></button>
+<button class="essential-link" data-open-panel="savings"><span><img class="fairy-icon" src="assets/moon.png" alt=""></span><b>Alcancía de viaje</b><small>Consulta y registra tu ahorro</small></button><button class="essential-link" data-open-panel="settings"><span><img class="fairy-icon" src="assets/settings.png" alt=""></span><b>Configuración</b><small>Respaldo y preferencias</small></button>
+</div></div>
+
+</div></section>
+<section id="standalone-panel" class="standalone-panel" hidden>
+<div class="standalone-head"><button type="button" class="back-home" data-close-panel>← Volver a la portada</button><span id="standalone-kicker">ESPACIO PERSONAL</span></div>
+<div id="standalone-savings" class="standalone-view" hidden>
+<div id="saving-section" class="saving-section">
+<div class="chapter-label">Mi alcancía · Barcelona 2027</div><h2>Un sueño que va tomando forma.</h2>
+<p class="lead">Registra tus ahorros y consulta cuánto falta para completar tu meta.</p>
+<div class="saving-dashboard">
+<section class="saving-main"><div class="saving-stats">
+<article><span>AHORRADO</span><strong id="saving-total">$0</strong></article>
+<article><span>FALTA</span><strong id="saving-remaining">$50,000</strong></article>
+<article><span>PROGRESO</span><strong id="saving-progress">0%</strong></article>
+<article><span>FECHA OBJETIVO</span><strong id="saving-days">—</strong></article>
+</div>
+<div class="progress-label"><span>Mi progreso</span><strong id="saving-progress-label">Meta de viaje</strong></div><div class="progress-track"><div id="saving-bar"></div></div>
+<div class="saving-recommendations"><article><small>AHORRO MENSUAL SUGERIDO</small><strong id="saving-monthly">$0</strong></article><article><small>AHORRO SEMANAL SUGERIDO</small><strong id="saving-weekly">$0</strong></article><article><small>OBJETIVO</small><strong>$50,000 MXN</strong></article></div>
+</section>
+<div class="saving-side">
+<section class="saving-edit"><h3>Mi meta</h3><form id="saving-settings"><label>Meta de ahorro (MXN)<input id="saving-goal" type="number" min="1" required></label><label>Fecha objetivo<input id="saving-date" type="date" required></label><button class="saving-button" type="submit">Guardar meta</button></form></section>
+<section class="saving-add"><h3>Registrar movimiento</h3><form id="saving-form"><label>Tipo<select id="saving-type"><option value="deposito">Ahorro / depósito</option><option value="retiro">Retiro</option></select></label><label>Cantidad (MXN)<input id="saving-amount" type="number" min="1" step="0.01" required placeholder="500"></label><label>Fecha<input id="saving-movement-date" type="date" required></label><label>Nota<input id="saving-note" type="text" maxlength="90" placeholder="Ahorro de la semana"></label><button class="saving-button" type="submit">Añadir movimiento</button></form></section>
+</div></div>
+<section class="saving-history"><h3>Mis movimientos</h3><div id="saving-movements"><p class="saving-empty">Cargando movimientos…</p></div></section>
+<div class="saving-tools"><button type="button" id="saving-export">Exportar ahorro</button><label for="saving-import">Importar respaldo</label><input id="saving-import" type="file" accept="application/json" hidden></div>
+</div></div>
+<div id="standalone-settings" class="standalone-view" hidden><div class="chapter-label">Preferencias del diario</div><h2>Configuración</h2><p class="lead">Administra tus datos y conserva una copia de tus avances. El guardado actual funciona en este dispositivo; la sincronización entre dispositivos requiere conectar la base de datos compartida.</p><div id="backup-tools-slot"><div class="backup-tools"><button type="button" id="export-trip-backup">Guardar copia de mis datos</button><label for="import-trip-backup">Restaurar copia</label><input id="import-trip-backup" type="file" accept="application/json" hidden><small>La copia permite pasar tus avances manualmente a otro dispositivo.</small></div></div><div class="settings-note"><strong>Privacidad</strong><p>El acceso al diario está protegido con contraseña. No compartas la clave con otras personas.</p></div></div>
+</section>
+<div id="standalone-exchange" class="standalone-view" hidden>
+<div class="chapter-label">Moneda · Barcelona 2027</div><h2>El euro al día.</h2>
+<p class="lead">Consulta una referencia actualizada del euro frente al peso mexicano y calcula cuánto necesitas cambiar para tu viaje.</p>
+<div class="note-card exchange-panel">
+<div class="exchange-status"><span id="exchange-status">Consultando tipo de cambio…</span><small id="exchange-updated">—</small></div>
+<div class="exchange-rate-main"><small>REFERENCIA DE MERCADO · 1 EUR</small><strong id="exchange-mid">—</strong><span>pesos mexicanos</span></div>
+<div class="exchange-rate-grid">
+<article><small>COMPRA DE EUROS</small><strong id="exchange-buy">—</strong><span>Estimado que pagarías por 1 EUR</span></article>
+<article><small>VENTA DE EUROS</small><strong id="exchange-sell">—</strong><span>Estimado que recibirías por 1 EUR</span></article>
+</div>
+<p class="small">Compra y venta son estimaciones calculadas con un margen orientativo del 2% sobre la referencia. No son cotizaciones de BBVA ni de una casa de cambio. Confirma el precio final y las comisiones antes de cambiar dinero.</p>
+</div>
+<div class="note-card exchange-calculator"><h3>Calculadora de viaje</h3>
+<label>Quiero calcular
+<select id="exchange-mode"><option value="eur">Euros a pesos mexicanos</option><option value="mxn">Pesos mexicanos a euros</option></select></label>
+<label id="exchange-amount-label">Cantidad en euros<input id="exchange-amount" type="number" min="0" step="0.01" value="100" inputmode="decimal"></label>
+<div class="exchange-result"><small>RESULTADO APROXIMADO</small><strong id="exchange-result">—</strong></div>
+</div>
+<p class="small">Fuente de referencia: <a href="https://frankfurter.dev/es/" target="_blank" rel="noopener noreferrer">Frankfurter API ↗</a>. La fuente publica tipos medios diarios de bancos centrales y fuentes oficiales; no es un mercado de cotización en tiempo real.</p>
+</div>
+<div id="reader" hidden>
+<section id="diary-page-0" class="book-content"><div class="chapter-label">Bienvenida · Antes de comenzar</div><h2>Una aventura que es solo tuya.</h2><p class="lead">Este pequeño libro es para acompañarte antes, durante y después de Barcelona. Aquí encontrarás lugares por descubrir, historias, páginas libres y algunas palabras que Isaac dejó para ti. Ve a tu ritmo. No hay una forma correcta de vivir un viaje.</p><div class="note-card"><h3>Una nota para ti</h3><p class="lead">Que cada calle te regale una sorpresa, que encuentres belleza en los detalles pequeños y que, cuando cierres este diario, tengas un montón de historias que sean solamente tuyas.</p><p class="small">Con cariño, Isaac ♡</p></div><button class="secondary" data-page="1">Ver el índice ilustrado →</button></section>
+<section id="diary-page-1" class="book-content"><div class="chapter-label">Índice del diario</div><h2>Elige por dónde empezar.</h2><p class="lead">Puedes recorrer las páginas en orden o abrir directamente el capítulo que te apetezca.</p><div class="chapter-list">
+<button class="chapter" data-page="2"><span>01 · Preparativos</span><small>Antes de emprender el viaje</small></button>
+
+
+<button class="chapter" data-page="3"><span>02 · Mi presupuesto</span><small>Organiza tus gastos en Barcelona</small></button>
+
+<button class="chapter" data-page="4"><span>04 · Barcelona histórica</span><small>Calles, plazas y arquitectura</small></button>
+<button class="chapter" data-page="5"><span>05 · Rincones y descubrimientos</span><small>Pequeñas experiencias para disfrutar</small></button>
+<button class="chapter" data-page="6"><span>06 · Cartas para el corazón</span><small>Mensajes para distintos momentos</small></button>
+<button class="chapter" data-page="7"><span>07 · Mis páginas libres</span><small>Dibujos, garabatos e ideas</small></button>
+<button class="chapter" data-page="8"><span>08 · Al volver</span><small>Un recuerdo que se queda</small></button>
+</div></section>
+<section id="diary-page-2" class="book-content"><div class="chapter-label">Capítulo 01 · Preparativos</div><h2>Antes de abrir la puerta.</h2><p class="lead">Prepara lo importante con tiempo. Esta lista reúne la maleta y los documentos para viajar a Barcelona en febrero de 2027. Marca cada tarea cuando esté lista; el progreso se guarda en este dispositivo.</p>
+<div class="note-card"><h3>Mi maleta pequeña</h3>
+<p class="small">La idea es viajar ligero y evitar pagar equipaje extra. Antes de salir, revisa las medidas y el peso incluidos en el boleto: cambian según la aerolínea.</p>
+<div id="packing-list" class="packing-list">
+<label><input type="checkbox" data-pack="shoes"> Un par de zapatos cómodos para caminar</label>
+<label><input type="checkbox" data-pack="clothes"> Ropa combinable para varios días y ropa interior</label>
+<label><input type="checkbox" data-pack="coat"> Una chamarra abrigadora y una capa ligera</label>
+<label><input type="checkbox" data-pack="rain"> Paraguas compacto o impermeable ligero</label>
+<label><input type="checkbox" data-pack="toiletries"> Bolsa pequeña con artículos de higiene básicos</label>
+<label><input type="checkbox" data-pack="charger"> Cargador, cable y batería externa (en equipaje de mano)</label>
+<label><input type="checkbox" data-pack="meds"> Medicamentos personales y documentos médicos, siempre a mano</label>
+<label><input type="checkbox" data-pack="souvenir"> Dejar un pequeño espacio para recuerdos ligeros</label>
+</div><p class="packing-progress" id="packing-progress">0 de 8 listos</p>
+<p class="small">Para los recuerdos: prioriza postales, imanes, separadores o detalles planos y pequeños. No hace falta llevar una bolsa extra ni comprar objetos voluminosos.</p></div>
+
+<div class="note-card"><h3>Internet al llegar · eSIM</h3>
+<p>Una eSIM puede darle datos móviles en Barcelona desde que aterrice, sin buscar una tienda. Antes de comprarla, comprueba que su teléfono sea compatible con eSIM y esté desbloqueado para otras compañías.</p>
+<div class="packing-list">
+<label><input type="checkbox" data-doc="esim-compatible"> Confirmar compatibilidad eSIM y que el teléfono esté desbloqueado.</label>
+<label><input type="checkbox" data-doc="esim-buy"> Comprar un paquete de datos para España o Europa antes del viaje.</label>
+<label><input type="checkbox" data-doc="esim-install"> Instalar la eSIM con Wi-Fi antes de salir de México.</label>
+<label><input type="checkbox" data-doc="esim-activate"> Al aterrizar, activar la eSIM para datos y desactivar la itinerancia de datos de la línea mexicana.</label>
+</div>
+<p class="small">Puede conservar su número mexicano y WhatsApp. No borre su SIM principal; solo configure la eSIM como línea de datos. La compatibilidad y los pasos exactos dependen del modelo del teléfono.</p></div>
+
+<div class="note-card"><h3>Documentos para viajar</h3>
+<p class="small">Andrea viaja con pasaporte mexicano por turismo, por menos de 90 días.</p>
+<h3>Pasaporte y entrada</h3>
+<p>El pasaporte debe estar en buen estado, expedido hace menos de 10 años y vigente al menos 3 meses después de la fecha de salida del espacio Schengen. Para viajar con margen, es recomendable que tenga 6 meses de vigencia al iniciar el viaje. Las personas mexicanas no necesitan visa para turismo de hasta 90 días dentro de un periodo de 180 días.</p>
+<p class="small">Trámite o renovación: <a href="https://citas.sre.gob.mx/" target="_blank" rel="noopener noreferrer">citas SRE ↗</a>. Revisa si ETIAS ya es obligatorio para febrero de 2027 en el <a href="https://travel-europe.europa.eu/etias" target="_blank" rel="noopener noreferrer">portal oficial de la Unión Europea ↗</a>.</p>
+<div class="packing-list"><label><input type="checkbox" data-doc="passport"> Pasaporte vigente y en buen estado.</label><label><input type="checkbox" data-doc="etias"> Revisar y tramitar ETIAS si ya corresponde.</label></div>
+<h3>Vuelos y alojamiento</h3>
+<p>Conservar los boletos de ida y regreso con el nombre igual al pasaporte. Si se hospedará en casa de amistades, la persona anfitriona en España debe tramitar la carta de invitación ante la Policía Nacional y cubrir las fechas reales.</p>
+<p class="small">Carta de invitación: <a href="https://www.policia.es/_es/extranjeria_extranjeros.php" target="_blank" rel="noopener noreferrer">Policía Nacional ↗</a>.</p>
+<div class="packing-list"><label><input type="checkbox" data-doc="outbound"> Vuelo de ida confirmado.</label><label><input type="checkbox" data-doc="return"> Vuelo de regreso confirmado.</label><label><input type="checkbox" data-doc="invitation"> Carta de invitación oficial recibida, si se aloja en casa particular.</label><label><input type="checkbox" data-doc="host"> Dirección y teléfono de la persona anfitriona.</label></div>
+<h3>Respaldo económico · BBVA</h3>
+<p>Si Isaac cubrirá los gastos, Andrea puede llevar la carta de responsabilidad económica, el acta de matrimonio. Para respaldar la capacidad económica, descarga los estados de cuenta desde la app BBVA:</p>
+<ol>
+<li>Abre la app BBVA e inicia sesión.</li>
+<li>Selecciona la cuenta donde recibes tus ingresos o mantienes los fondos.</li>
+<li>Entra a “Estado de cuenta” o “Descargar estado de cuenta”.</li>
+<li>Elige los últimos tres periodos mensuales disponibles y descarga cada PDF.</li>
+<li>Guarda los archivos PDF en el teléfono para tenerlos disponibles durante el viaje.</li>
+</ol>
+<p class="small">Los nombres de las opciones pueden variar con las actualizaciones de la app. BBVA también explica cómo consultar y descargar estados de cuenta en su <a href="https://www.bbva.mx/educacion-financiera/banca-digital/cuenta-digital-que-es-estado-de-cuenta.html" target="_blank" rel="noopener noreferrer">guía oficial ↗</a>. Presenta documentos auténticos y recientes; no compartas contraseñas, NIP ni códigos de acceso.</p>
+<div class="packing-list"><label><input type="checkbox" data-doc="support-letter"> Carta de responsabilidad económica firmada por Isaac.</label><label><input type="checkbox" data-doc="bank"> Descargar los últimos tres estados de cuenta BBVA en PDF.</label><label><input type="checkbox" data-doc="funds"> Comprobar fondos disponibles y llevar tarjeta habilitada para uso internacional.</label></div>
+<h3>Medicamentos personales</h3>
+<p>Llevar los medicamentos en su empaque etiquetado, dentro del equipaje de mano y en cantidad acorde con la duración del viaje. Evita pasarlos a pastilleros sin conservar la identificación de cada medicamento. Pide al médico una receta y un informe firmado y sellado que indique el nombre del medicamento o principio activo, dosis y horario.</p>
+<p><strong>Importante:</strong> algunos principios activos psicotrópicos o estupefacientes están fiscalizados. Si alguno de sus medicamentos está en esa lista, puede necesitar un permiso de la AEMPS para entrar a España. Hay que revisar cada principio activo con su médico y tramitar el permiso antes del viaje; la AEMPS indica un mínimo de 10 días para procesarlo y una validez máxima de 3 meses. No todos los medicamentos psiquiátricos requieren ese permiso.</p>
+<p class="small">Requisitos y solicitud: <a href="https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/certificados-y-permisos-para-el-transporte-de-medicamentos-estupefacientes-y-psicotropos-por-viajeros-en-tratamiento-medico/" target="_blank" rel="noopener noreferrer">AEMPS · Permisos para viajeros ↗</a>. Para dudas de entrada a España: estupefacientes_viajeros@aemps.es. No suspendas ni cambies el tratamiento por el viaje sin indicación médica.</p>
+<div class="packing-list"><label><input type="checkbox" data-doc="medication-boxes"> Medicamentos en sus envases etiquetados y dentro del equipaje de mano.</label><label><input type="checkbox" data-doc="medication-report"> Receta e informe médico firmado y sellado, con principio activo y dosis.</label><label><input type="checkbox" data-doc="medication-check"> Consultar si algún principio activo requiere permiso AEMPS.</label><label><input type="checkbox" data-doc="medication-permit"> Tramitar y llevar el permiso AEMPS, si aplica.</label><label><input type="checkbox" data-doc="medication-quantity"> Llevar solo la cantidad necesaria y conservar los medicamentos durante el trayecto.</label></div>
+<h3>Seguro y últimos detalles</h3>
+<p>El seguro de viaje es recomendable. Guarda la póliza, el teléfono de asistencia y las reservas en el móvil sin conexión. El registro SIRME de la SRE es gratuito y voluntario.</p>
+<p class="small">Registro: <a href="https://portales.sre.gob.mx/sirme/" target="_blank" rel="noopener noreferrer">SIRME · SRE ↗</a>. Revisa los requisitos oficiales de nuevo antes de febrero de 2027, porque pueden cambiar.</p>
+<div class="packing-list"><label><input type="checkbox" data-doc="insurance"> Seguro de viaje y teléfono de asistencia.</label><label><input type="checkbox" data-doc="sirme"> Registro SIRME, si lo desea.</label></div>
+</div>
+<p class="packing-progress" id="documents-progress">0 documentos listos</p>
+<p class="small">Consejo de Bicha: no llenes cada minuto. A veces el mejor recuerdo aparece cuando no estás buscando nada.</p></section><section id="diary-page-3" class="book-content"><div class="chapter-label">Capítulo 02 · Mi presupuesto</div><h2>Un viaje bonito, sin perder de vista los gastos.</h2><p class="lead">Una referencia para organizar el dinero durante cuatro días. El alojamiento y los vuelos no están incluidos. Como algunas comidas estarán cubiertas por tus anfitriones, el gasto real puede ser menor.</p><div class="note-card"><h3>Presupuesto orientativo por persona</h3><p><strong>Plan sencillo: 220–300 €</strong><br>Comidas sencillas, transporte público y algunas entradas.</p><p><strong>Con más comodidad: 320–480 €</strong><br>Más visitas, cafés, comidas variadas y algún capricho.</p><p class="small">Son estimaciones iniciales, no precios garantizados. Conviene revisar tarifas, reservas y transporte antes del viaje.</p></div><div class="note-card"><h3>Mi pequeño control de gastos</h3><p class="small">Anota aquí cuánto quieres destinar a cada cosa. Los importes se pueden cambiar.</p><div class="budget-inputs"><label>Comidas (€)<input class="budget-field" type="number" min="0" placeholder="0"></label><label>Transporte (€)<input class="budget-field" type="number" min="0" placeholder="0"></label><label>Entradas y visitas (€)<input class="budget-field" type="number" min="0" placeholder="0"></label><label>Caprichos y recuerdos (€)<input class="budget-field" type="number" min="0" placeholder="0"></label></div><p><strong>Total planeado: <span id="budget-total">0 €</span></strong></p></div>
+</div></section>
+
+
+<section id="diary-page-4" class="book-content"><div class="chapter-label">Capítulo 04 · Barcelona histórica</div><h2>Piedra, luz e historias.</h2><p class="lead">Unas paradas para conocer la ciudad con calma. Consulta horarios y tarifas oficiales antes de ir; los precios pueden cambiar.</p><div class="note-card"><h3>Barri Gòtic</h3><p class="lead">Callejuelas medievales, el Pont del Bisbe, la Plaça del Rei y rincones escondidos. Ideal para caminar sin prisa y mirar hacia arriba.</p><p class="small">Entrada libre para recorrer las calles.</p></div><div class="note-card"><h3>Santa Maria del Mar y El Born</h3><p class="lead">Una basílica gótica y un barrio lleno de historia, cafés y pequeñas tiendas.</p></div><div class="note-card"><h3>Sagrada Família</h3><p class="lead">Una visita que conviene reservar con antelación en su web oficial: sagradafamilia.org.</p></div><div id="itinerary-grid" class="itinerary-grid"></div><h3 class="section-subtitle">Lugares para descubrir</h3><p class="small">Marca los lugares que visites. Los precios son orientativos; consulta siempre la web oficial antes de desplazarte.</p><div class="place-controls"><input id="place-search" type="search" placeholder="Buscar lugar o barrio…"><select id="place-filter"><option value="todos">Todos los lugares</option><option value="gratis">Gratis</option><option value="pago">Con coste</option></select></div><div id="places-grid" class="places-grid"></div></section>
+<section id="diary-page-5" class="book-content"><div class="chapter-label">Capítulo 05 · Rincones y descubrimientos</div><h2>Deja que la ciudad te sorprenda.</h2><p class="lead">No todo tiene que ser una visita famosa. Regálate un rato en una plaza, entra a una librería, descubre una fachada bonita o siéntate a observar la vida pasar.</p><div class="note-card"><h3>Una pequeña misión</h3><p>Encuentra un detalle que casi nadie mire: una puerta antigua, un balcón, una baldosa, una sombra bonita. Guárdalo en tu memoria.</p></div><p class="small">Bicha recomienda: caminar con curiosidad y descansar cuando el cuerpo lo pida.</p></section>
+<section id="diary-page-6" class="book-content"><div class="chapter-label">Capítulo 06 · Cartas para el corazón</div><h2>Abre una cuando lo necesites.</h2><p class="lead">Estas cartas están pensadas para acompañarte en momentos distintos. Los mensajes personales pueden editarse cuando Isaac los escriba.</p><div class="letter-grid"><button class="envelope" aria-expanded="false">✉️<b>Si extrañas tu hogar</b><small>Una carta para sentirte cerca</small></button><div class="letter-body">Si hoy extrañas tu hogar, respira. Estás viviendo algo nuevo y puedes disfrutarlo sin dejar de extrañar lo que amas. Estoy orgulloso de ti y te llevo conmigo, incluso a la distancia. ♡</div><button class="envelope" aria-expanded="false">✉️<b>Si necesitas ánimo</b><small>Un pequeño impulso</small></button><div class="letter-body">No tienes que poder con todo ni aprovechar cada segundo. Descansa, ve despacio y recuerda lo capaz que eres. Un día difícil no arruina una aventura.</div><button class="envelope" aria-expanded="false">✉️<b>Si te sientes sola</b><small>Un abrazo en palabras</small></button><div class="letter-body">Aunque hoy estemos lejos, no estás sola en lo que sientes. Puedes escribirme, llamarme o simplemente tomarte un momento para ti. Te quiero.</div><button class="envelope" aria-expanded="false">✉️<b>Si tu día fue maravilloso</b><small>Para celebrar contigo</small></button><div class="letter-body">Ojalá pudiera escuchar cada detalle de ese día. Guárdalo bien, celébralo y disfruta esa felicidad. Me encanta imaginarte descubriendo cosas nuevas.</div><button class="envelope" aria-expanded="false">✉️<b>Cuando estés cansada</b><small>Permiso para descansar</small></button><div class="letter-body">No tienes que seguir caminando para que el día valga la pena. Busca un lugar cómodo, toma algo calentito y descansa. Cuidarte también forma parte del viaje.</div><button class="envelope" aria-expanded="false">✉️<b>Cuando algo te emocione</b><small>Comparte tu descubrimiento</small></button><div class="letter-body">Qué bonito que algo nuevo te haga brillar los ojos. Disfrútalo muchísimo y, cuando quieras, cuéntame todo. Quiero conocer Barcelona a través de tus historias.</div><button class="envelope" aria-expanded="false">✉️<b>Al terminar la aventura</b><small>Para cerrar este capítulo</small></button><div class="letter-body">Volver no significa que la aventura termine. Todo lo que descubriste ahora forma parte de ti. Ojalá regreses llena de historias y con ganas de volver a sorprenderte.</div><button class="envelope" aria-expanded="false">✉️<b>Para recordar cuánto te quiero</b><small>Una verdad que no cambia</small></button><div class="letter-body">La distancia no cambia lo que siento por ti. Este diario es una forma pequeña de acompañarte, de recordarte que pienso en ti y que deseo que vivas algo precioso. Te quiero.</div></div><p class="small">Nota: estos son textos iniciales editables; Isaac podrá personalizarlos con sus propias palabras.</p></section>
+<section id="diary-page-7" class="book-content"><div class="chapter-label">Capítulo 07 · Mis páginas libres</div><h2>Este espacio es tuyo.</h2><p class="lead">Dibuja algo que viste, garabatea mientras tomas un café o deja aquí una idea. No tiene que quedar perfecto.</p><div class="draw-wrap"><div class="draw-tools"><label class="small">Color <input id="pen-color" type="color" value="#b87996"></label><label class="small">Trazo <input id="pen-size" type="range" min="1" max="14" value="3"></label><button id="clear-drawing">Borrar</button><button id="save-drawing">Guardar dibujo</button></div><canvas id="drawing" aria-label="Lienzo para dibujar"></canvas></div><p class="small">El dibujo se descarga como imagen PNG en este dispositivo.</p></section>
+<section id="diary-page-8" class="book-content"><div class="chapter-label">Capítulo 08 · Al volver</div><h2>La aventura se queda contigo.</h2><p class="lead">Cuando regreses, este libro seguirá aquí para que recuerdes lo que te hizo sonreír, lo que aprendiste y los pequeños momentos que hicieron especial el viaje.</p><div class="note-card"><h3>Una última página</h3><p class="lead">No importa cuántas ciudades conozcas: ojalá nunca pierdas esa parte de ti que se emociona al descubrir algo nuevo.</p><p class="small">Con todo mi cariño, Isaac ♡</p></div></section>
+
+</div></main></div><script src="data.js?v=24"></script><script src="diario.js?v=31"></script><script src="ahorro.js?v=26"></script><script src="auto-update.js?v=24"></script><script>
+/* Navegación estable: asignación directa de destinos */
+(function(){
+ const cover=document.getElementById('cover');
+ const reader=document.getElementById('reader');
+ const panel=document.getElementById('standalone-panel');
+ const pages=Array.from(document.querySelectorAll('[id^="diary-page-"]'));
+ const menus=Array.from(document.querySelectorAll('.menu-link'));
+ let previous={type:'cover',index:0};
+ function activeButton(button){
+  menus.forEach(item=>{item.classList.toggle('active',item===button);if(item===button)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current')});
+ }
+ function openPage(value,button){
+  const id='diary-page-'+String(value);
+  const target=document.getElementById(id);
+  if(!target){console.error('No existe la página:',id);return}
+  cover.hidden=true;cover.style.display='none';
+  panel.hidden=true;panel.style.display='none';
+  reader.hidden=false;reader.style.display='block';
+  pages.forEach(page=>{
+   const chosen=page===target;
+   page.hidden=!chosen;
+   page.classList.toggle('active',chosen);
+   page.style.display=chosen?'block':'none';
+  });
+  previous={type:'page',index:String(value)};
+  activeButton(button||document.querySelector('.menu-link[data-menu-page="'+value+'"]'));
+  window.scrollTo(0,0);
+ }
+ function openPanel(name,button){
+  const view=document.getElementById('standalone-'+name);
+  if(!view){console.error('No existe el panel:',name);return}
+  const current=pages.find(page=>page.classList.contains('active'));
+  if(current)previous={type:'page',index:current.id.replace('diary-page-','')};
+  cover.hidden=true;cover.style.setProperty('display','none','important');
+  pages.forEach(page=>{page.hidden=true;page.style.setProperty('display','none','important');page.classList.remove('active')});
+  reader.hidden=true;reader.style.setProperty('display','none','important');
+  panel.hidden=false;panel.style.setProperty('display','block','important');
+  panel.querySelectorAll('.standalone-view').forEach(item=>{item.hidden=true;item.style.display='none'});
+  view.hidden=false;view.style.display='block';
+  activeButton(button);window.scrollTo(0,0);
+ }
+ menus.forEach(button=>{
+  button.onclick=function(event){
+   event.preventDefault();
+   if(button.hasAttribute('data-menu-home')){
+    cover.hidden=false;cover.style.display='grid';reader.hidden=true;reader.style.display='none';panel.hidden=true;panel.style.display='none';
+    pages.forEach(page=>{page.hidden=true;page.style.display='none';page.classList.remove('active')});
+    previous={type:'cover',index:0};activeButton(button);window.scrollTo(0,0);
+   }else if(button.hasAttribute('data-menu-page')){
+    openPage(button.getAttribute('data-menu-page'),button);
+   }else if(button.hasAttribute('data-menu-panel')){
+    openPanel(button.getAttribute('data-menu-panel'),button);
+   }
+  };
+ });
+ const sideMenu=document.getElementById('side-menu');
+ const scrim=document.getElementById('mobile-menu-scrim');
+ const mobileDock=[...document.querySelectorAll('.mobile-dock-item')];
+ function closeMobileMenu(){sideMenu?.classList.remove('mobile-menu-open');if(scrim)scrim.hidden=true;}
+ function syncMobileDock(button){
+  mobileDock.forEach(x=>x.classList.remove('active'));
+  if(!button)return;
+  const page=button.getAttribute('data-menu-page');
+  const panelName=button.getAttribute('data-menu-panel');
+  if(button.hasAttribute('data-menu-home'))mobileDock.find(x=>x.hasAttribute('data-mobile-home'))?.classList.add('active');
+  else if(page==='2')mobileDock.find(x=>x.getAttribute('data-mobile-page')==='2')?.classList.add('active');
+  else if(page==='4'||page==='5')mobileDock.find(x=>x.getAttribute('data-mobile-page')==='4')?.classList.add('active');
+  else if(page==='6'||page==='7'||page==='8')mobileDock.find(x=>x.getAttribute('data-mobile-page')==='6')?.classList.add('active');
+  else if(panelName)mobileDock.find(x=>x.id==='mobile-more')?.classList.add('active');
+ }
+ const originalActiveButton=activeButton;
+ activeButton=function(button){originalActiveButton(button);syncMobileDock(button);closeMobileMenu();};
+ document.querySelector('[data-mobile-home]')?.addEventListener('click',()=>document.querySelector('[data-menu-home]')?.click());
+ document.querySelectorAll('[data-mobile-page]').forEach(x=>x.addEventListener('click',()=>document.querySelector('.menu-link[data-menu-page="'+x.dataset.mobilePage+'"]')?.click()));
+ document.getElementById('mobile-more')?.addEventListener('click',()=>{
+  const opened=sideMenu?.classList.toggle('mobile-menu-open');
+  if(scrim)scrim.hidden=!opened;
+ });
+ scrim?.addEventListener('click',closeMobileMenu);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobileMenu()});
+ const opener=document.getElementById('open-book');
+ if(opener)opener.onclick=()=>openPage(0,document.querySelector('.menu-link[data-menu-page="0"]'));
+ document.querySelectorAll('[data-page],[data-direct-page]').forEach(button=>{
+  button.onclick=function(event){event.preventDefault();openPage(button.getAttribute('data-page')||button.getAttribute('data-direct-page'))};
+ });
+ document.querySelectorAll('[data-open-panel]').forEach(button=>{
+  button.onclick=function(event){event.preventDefault();const name=button.getAttribute('data-open-panel');openPanel(name,document.querySelector('.menu-link[data-menu-panel="'+name+'"]'))};
+ });
+ const back=panel.querySelector('[data-close-panel]');
+ if(back)back.onclick=function(event){
+  event.preventDefault();
+  if(previous.type==='page')openPage(previous.index);
+  else{panel.hidden=true;panel.style.display='none';reader.hidden=true;reader.style.display='none';cover.hidden=false;cover.style.display='grid';activeButton(document.querySelector('[data-menu-home]'))}
+ };
+ pages.forEach(page=>{page.hidden=true;page.style.display='none';page.classList.remove('active')});
+ activeButton(document.querySelector('[data-menu-home]'));
+})();
+</script></body></html>
