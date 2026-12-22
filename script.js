@@ -66,27 +66,46 @@
   updateControls(0);updateProgress();
 
   const sound=document.getElementById('soundToggle');
-  let audio=null,oscillators=[];
+  let audio=null, master=null, pianoTimer=null, noteIndex=0;
+  const progression=[
+    [261.63,329.63,392.00],[220.00,261.63,329.63],
+    [174.61,220.00,261.63],[196.00,246.94,293.66]
+  ];
+  function playPianoNote(frequency,when,velocity=.18){
+    if(!audio||!master)return;
+    const osc=audio.createOscillator(),gain=audio.createGain(),filter=audio.createBiquadFilter();
+    osc.type='triangle';osc.frequency.setValueAtTime(frequency,when);
+    filter.type='lowpass';filter.frequency.value=1900;
+    gain.gain.setValueAtTime(.0001,when);
+    gain.gain.exponentialRampToValueAtTime(velocity,when+.012);
+    gain.gain.exponentialRampToValueAtTime(.0001,when+1.65);
+    osc.connect(filter);filter.connect(gain);gain.connect(master);
+    osc.start(when);osc.stop(when+1.7);
+    osc.onended=()=>{osc.disconnect();filter.disconnect();gain.disconnect()};
+  }
+  function pianoPhrase(){
+    if(!audio)return;
+    const chord=progression[noteIndex%progression.length],now=audio.currentTime+.03;
+    chord.forEach((frequency,i)=>playPianoNote(frequency,now+i*.035,.085));
+    const melody=[chord[2]*2,chord[1]*2,chord[0]*2,chord[1]*2];
+    melody.forEach((frequency,i)=>playPianoNote(frequency,now+.38+i*.42,.105));
+    noteIndex++;
+  }
   sound?.addEventListener('click',async()=>{
     if(audio){
-      oscillators.forEach(node=>{try{node.stop();node.disconnect()}catch(_){}});
-      oscillators=[];await audio.close();audio=null;
-      sound.classList.remove('is-selected');
-      sound.setAttribute('aria-label','Activar ambiente sonoro');
-      sound.title='Ambiente sonoro desactivado';return;
+      clearInterval(pianoTimer);pianoTimer=null;
+      try{await audio.close()}catch(_){}
+      audio=null;master=null;sound.classList.remove('is-selected');
+      sound.setAttribute('aria-label','Activar piano ambiental');
+      sound.title='Piano ambiental desactivado';return;
     }
     const AudioContextClass=window.AudioContext||window.webkitAudioContext;
-    if(!AudioContextClass){sound.title='Este navegador no permite ambiente sonoro';return}
+    if(!AudioContextClass){sound.title='Este navegador no permite audio';return}
     audio=new AudioContextClass();await audio.resume();
-    const master=audio.createGain();master.gain.value=.012;master.connect(audio.destination);
-    [174.61,261.63,349.23].forEach((frequency,index)=>{
-      const oscillator=audio.createOscillator(),gain=audio.createGain();
-      oscillator.type=index===0?'sine':'triangle';oscillator.frequency.value=frequency;
-      gain.gain.value=index===0?.45:.18;oscillator.connect(gain);gain.connect(master);
-      oscillator.start();oscillators.push(oscillator);
-    });
+    master=audio.createGain();master.gain.value=.22;master.connect(audio.destination);
+    pianoPhrase();pianoTimer=setInterval(pianoPhrase,2700);
     sound.classList.add('is-selected');
-    sound.setAttribute('aria-label','Desactivar ambiente sonoro');
-    sound.title='Ambiente sonoro activado';
+    sound.setAttribute('aria-label','Desactivar piano ambiental');
+    sound.title='Piano ambiental activado';
   });
 })();
