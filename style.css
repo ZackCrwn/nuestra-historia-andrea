@@ -298,68 +298,7 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:26px clamp(24
 }
 
 
-/* Portada y dedicatoria: dos páginas al tamaño original de la portada */
-.hero.hero-image-cover{
-  display:flex;
-  width:100%;
-  max-width:none;
-  min-height:calc(100svh - 79px);
-  margin:0;
-  padding:18px 20px;
-  box-sizing:border-box;
-  align-items:center;
-  justify-content:center;
-  background:#eee5ed;
-}
-.hero.hero-image-cover::before,
-.hero.hero-image-cover::after{display:none}
-.storybook-spread{
-  display:grid;
-  grid-template-columns:510px 510px;
-  gap:24px;
-  width:1044px;
-  max-width:100%;
-  margin:0 auto;
-  align-items:center;
-  justify-content:center;
-}
-.storybook-spread .cover-image-link{
-  display:block;
-  width:510px;
-  max-width:none;
-  height:auto;
-  max-height:none;
-  margin:0;
-  padding:0;
-  line-height:0;
-  filter:none;
-}
-.storybook-spread .cover-image,
-.storybook-spread .andy-page-image{
-  display:block;
-  width:510px;
-  max-width:none;
-  height:auto;
-  max-height:none;
-  margin:0;
-  padding:0;
-  border:0;
-  object-fit:contain;
-  filter:none;
-}
-@media(max-width:1083px) and (min-width:701px){
- .storybook-spread{grid-template-columns:510px 510px;width:1044px;max-width:none;gap:24px}
- .storybook-spread .cover-image-link,
- .storybook-spread .cover-image,
- .storybook-spread .andy-page-image{width:510px;max-width:none}
-}
-@media(max-width:700px){
- .hero.hero-image-cover{min-height:0;padding:12px}
- .storybook-spread{grid-template-columns:1fr;width:min(100%,520px);gap:14px}
- .storybook-spread .cover-image-link,
- .storybook-spread .cover-image,
- .storybook-spread .andy-page-image{width:100%;max-width:100%}
-}
+/* Las reglas actuales de portada viven en storybook.css para evitar conflictos de tamaños. */
 
 /* NUESTRA HISTORIA · skin de la plataforma de streaming */
 :root{
