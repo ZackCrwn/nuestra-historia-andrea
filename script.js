@@ -3,18 +3,18 @@
   const sections = [...document.querySelectorAll('main > section')];
   const names = {
     inicio:'PORTADA',
-    historia:'PRÓLOGO',
-    indice:'ÍNDICE',
-    capitulos:'CAPÍTULO I',
-    'capitulo-ii':'CAPÍTULO II',
-    'capitulo-iii':'CAPÍTULO III',
+    historia:'NOSOTROS',
+    indice:'EXPLORAR',
+    capitulos:'ORIGEN',
+    'capitulo-ii':'AMOR',
+    'capitulo-iii':'HOGAR',
     familia:'NUESTRA FAMILIA',
     'lo-que-admiro':'LO BONITO',
     'rincon-bonito':'DETALLES',
-    'capitulo-iv':'CAPÍTULO IV',
-    'capitulo-v':'CAPÍTULO V',
+    'capitulo-iv':'RECUERDOS',
+    'capitulo-v':'JUNTOS',
     antonio:'ANTONIO',
-    'capitulo-vii':'SUEÑOS',
+    'capitulo-vii':'FUTURO',
     carta:'CARTA FINAL',
     sorpresa:'SORPRESA'
   };

@@ -100,3 +100,14 @@ a:focus-visible,button:focus-visible{outline:2px solid #d6b6f0!important;outline
 }
 @media(max-width:390px){.contents-list{grid-template-columns:1fr!important}.keepsake-grid{grid-template-columns:1fr!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* SINGLE-PAGE SECTIONS — remove episodic/book navigation */
+.story-section{width:min(calc(100% - 48px),1220px)!important;margin:clamp(30px,5vw,64px) auto!important;padding:clamp(34px,5vw,70px)!important;background:linear-gradient(145deg,#211a29,#17121e)!important;border:1px solid var(--stream-line)!important;border-radius:12px!important;box-shadow:0 24px 70px #0003!important;color:#e9e0ee!important;scroll-margin-top:96px}
+.story-section .chapter-heading{display:block!important;padding-bottom:22px!important;margin-bottom:30px!important}
+.story-section .chapter-heading .eyebrow{margin-bottom:10px!important}
+.story-section .chapter-heading h2{margin:0!important}
+.story-section .chapter-number{display:none!important}
+.contents-list a>span{font:700 9px "DM Sans",sans-serif!important;letter-spacing:.15em!important;color:#c7a5e3!important;position:absolute;top:16px;left:18px}
+.contents-list a strong{font-size:20px!important}
+.page-controls{display:none!important}
+@media(max-width:700px){.story-section{width:calc(100% - 22px)!important;padding:34px 18px!important;margin:24px auto!important}}
