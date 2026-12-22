@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f4effa">
+  <meta name="theme-color" content="#100d17">
   <meta name="description" content="Un pequeño libro digital que cuenta nuestra historia.">
   <title>Nuestra historia — Isaac & Andrea</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,14 +11,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=cleanup-20261222">
   <link rel="stylesheet" href="storybook.css?v=cleanup-20261222">
+  <link rel="stylesheet" href="streaming.css?v=streaming-20261222">
 </head>
 <body>
 <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <div class="reading-progress" aria-hidden="true"><span id="readingProgress"></span></div>
   <header class="topbar">
     <a class="wordmark" href="#inicio" aria-label="Nuestra Historia"><img src="./assets/nuestra-historia-logo.svg" alt="Nuestra Historia"></a>
-    <nav aria-label="Navegación del libro">
-      <a href="#historia">Prólogo</a><a href="#capitulos">Capítulos</a><a href="#lo-que-admiro">Lo bonito</a><a href="#rincon-bonito">Detalles</a><a href="#sorpresa">Sorpresa</a><a href="#familia">Familia</a><a href="#antonio">Antonio</a><a href="#capitulo-vii">Sueños</a><a href="#carta">La carta</a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#indice">Explorar</a><a href="#capitulos">Nuestra historia</a><a href="#familia">Familia</a><a href="#antonio">Antonio</a><a href="#carta">La carta</a><a href="#sorpresa">La aventura</a>
     </nav>
     <button class="sound-toggle" id="soundToggle" type="button" aria-label="Activar ambiente sonoro" title="Ambiente sonoro">♫</button>
   </header>
@@ -30,7 +31,15 @@
           <img class="cover-image" src="./assets/portada-fairycore.png" alt="Portada ilustrada de Nuestra Historia, Isaac y Andrea." fetchpriority="high" decoding="async">
         </a>
         <img class="andy-page-image" src="./assets/andy-dedicatoria.png" alt="Imagen original de la dedicatoria para Andy." decoding="async">
-      </div>    </section>
+      </div>
+      <div class="streaming-feature-copy">
+        <p class="streaming-kicker">UNA PRODUCCIÓN ORIGINAL · ISAAC &amp; ANDREA</p>
+        <h1>Nuestra historia</h1>
+        <p class="streaming-meta">Romance · Recuerdos · Familia · Para siempre</p>
+        <p class="streaming-description">Una historia real, hecha de encuentros inesperados, pequeños mundos compartidos y recuerdos que merecen quedarse.</p>
+        <div class="streaming-actions"><a class="streaming-play" href="#historia">▶ <span>Comenzar a ver</span></a><a class="streaming-more" href="#indice">＋ <span>Explorar capítulos</span></a></div>
+      </div>
+    </section>
 
     <section class="intro section-shell" id="historia">
 <p class="eyebrow">ANTES DE QUE TODO COMENZARA</p>
@@ -43,7 +52,7 @@
 </section>
 
     <section class="contents section-shell" id="indice">
-      <div class="contents-heading"><p class="eyebrow">EL ÍNDICE DE NUESTROS RECUERDOS</p><h2>Un libro, <em>muchos momentos.</em></h2><p>Abre cualquier capítulo y vuelve a recorrerlo.</p></div>
+      <div class="contents-heading"><p class="eyebrow">TU CATÁLOGO PERSONAL</p><h2>Continúa <em>nuestra historia.</em></h2><p>Elige un recuerdo y vuelve a ese momento.</p></div>
       <div class="contents-list">
         <a href="#historia"><span>00</span><strong>Antes de que todo comenzara</strong><i>Prólogo</i></a>
         <a href="#capitulos"><span>01</span><strong>La flor entre miles</strong><i>El principio</i></a>
