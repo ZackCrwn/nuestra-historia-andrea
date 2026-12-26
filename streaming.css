@@ -44,7 +44,7 @@ body{margin:0;font-family:"DM Sans",sans-serif!important;overflow-x:hidden}
 .home-feature-card{position:relative;display:flex;flex-direction:column;justify-content:end;min-height:230px;padding:15px;overflow:hidden;border:1px solid var(--line);border-radius:8px;color:#fff;text-decoration:none;background:#211a29}
 .home-feature-card img,.home-card-gradient{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .home-card-gradient{background:linear-gradient(0deg,#09070df2,transparent 80%)}
-.home-feature-card small,.home-feature-card strong,.home-feature-card em{position:relative;z-index:1}
+.home-feature-card small,.home-feature-card strong,.home-feature-card em{position:relative;z-index:2}
 .home-feature-card small{font-size:8px;letter-spacing:.12em;color:#d5b9ee}.home-feature-card strong{margin-top:8px;font:600 22px "Cormorant Garamond",serif}.home-feature-card em{font-size:10px;color:#c6b9ce}
 .home-shelf-arrow{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:#211a29;color:#fff;cursor:pointer}
 .app-main>.intro{width:min(calc(100% - 48px),1000px);max-width:1000px;margin:0 auto;padding:44px 28px 30px;text-align:center}
@@ -184,13 +184,19 @@ a:focus-visible,button:focus-visible{outline:2px solid #d6b6f0;outline-offset:4p
 
 /* CINEMATIC SECTION COVERS */
 .home-feature-card{position:relative;overflow:hidden;isolation:isolate;background:#17101e}
-.home-cover-art{position:absolute;inset:0;z-index:-2;display:block;background-image:url("./assets/portadas-home.webp");background-repeat:no-repeat;background-size:500% 100%;background-position:0 50%;transform:scale(1.001);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.home-cover-art{position:absolute;inset:0;z-index:0;display:block;background-image:url("./assets/portadas-home.webp");background-repeat:no-repeat;background-size:500% 100%;background-position:0 50%;transform:scale(1.001);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
 .home-feature-card:hover .home-cover-art{transform:scale(1.055)}
 .home-cover-art.cover-nosotros{background-position:0% 50%}
 .home-cover-art.cover-familia{background-position:25% 50%}
 .home-cover-art.cover-antonio{background-position:50% 50%}
 .home-cover-art.cover-galeria{background-position:75% 50%}
 .home-cover-art.cover-carta{background-position:100% 50%}
-.home-card-gradient{z-index:-1;background:linear-gradient(180deg,rgba(9,6,14,.03) 18%,rgba(9,6,14,.2) 48%,rgba(9,6,14,.95) 100%)}
+.home-card-gradient{z-index:1;background:linear-gradient(180deg,rgba(9,6,14,.03) 18%,rgba(9,6,14,.2) 48%,rgba(9,6,14,.95) 100%)}
 .home-feature-card small,.home-feature-card strong,.home-feature-card em{position:relative;z-index:1}
 .home-feature-card:focus-visible{outline:2px solid #d9b4f1;outline-offset:4px}
+
+/* Layer correction: keep artwork above card background and below readable copy */
+.home-feature-card{isolation:isolate;background:#17101e}
+.home-feature-card>.home-cover-art{z-index:0!important}
+.home-feature-card>.home-card-gradient{z-index:1!important}
+.home-feature-card>small,.home-feature-card>strong,.home-feature-card>em{z-index:2!important}
