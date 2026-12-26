@@ -24,11 +24,18 @@
   const progress = document.getElementById('readingProgress');
   let active = 0;
 
+  const navLinks = [...document.querySelectorAll('.topbar nav a[href^="#"]')];
   function updateControls(index) {
     active = Math.max(0, Math.min(sections.length - 1, index));
     if (label) label.textContent = names[sections[active]?.id] || 'NUESTRA HISTORIA';
     if (prev) prev.disabled = active === 0;
     if (next) next.disabled = active === sections.length - 1;
+    const currentId = sections[active]?.id;
+    navLinks.forEach(link => {
+      const selected = link.getAttribute('href') === '#' + currentId;
+      if (selected) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
   }
   function updateProgress() {
     const max = document.documentElement.scrollHeight - window.innerHeight;
@@ -49,6 +56,7 @@
       const target = document.querySelector(link.getAttribute('href'));
       if (!target) return;
       event.preventDefault();
+      if (link.getAttribute('href') !== '#') history.replaceState(null,'',link.getAttribute('href'));
       target.scrollIntoView({behavior:reduceMotion.matches?'auto':'smooth',block:'start'});
     });
   });
