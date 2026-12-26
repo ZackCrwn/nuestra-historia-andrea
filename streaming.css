@@ -181,3 +181,16 @@ a:focus-visible,button:focus-visible{outline:2px solid #d6b6f0;outline-offset:4p
  .home-memory-rail>a{height:190px!important}
 }
 @media(prefers-reduced-motion:reduce){.home-feature-card,.home-feature-card img,.home-memory-rail>a,.home-memory-rail img{transition:none!important}}
+
+/* CINEMATIC SECTION COVERS */
+.home-feature-card{position:relative;overflow:hidden;isolation:isolate;background:#17101e}
+.home-cover-art{position:absolute;inset:0;z-index:-2;display:block;background-image:url("./assets/portadas-home.webp");background-repeat:no-repeat;background-size:500% 100%;background-position:0 50%;transform:scale(1.001);transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.home-feature-card:hover .home-cover-art{transform:scale(1.055)}
+.home-cover-art.cover-nosotros{background-position:0% 50%}
+.home-cover-art.cover-familia{background-position:25% 50%}
+.home-cover-art.cover-antonio{background-position:50% 50%}
+.home-cover-art.cover-galeria{background-position:75% 50%}
+.home-cover-art.cover-carta{background-position:100% 50%}
+.home-card-gradient{z-index:-1;background:linear-gradient(180deg,rgba(9,6,14,.03) 18%,rgba(9,6,14,.2) 48%,rgba(9,6,14,.95) 100%)}
+.home-feature-card small,.home-feature-card strong,.home-feature-card em{position:relative;z-index:1}
+.home-feature-card:focus-visible{outline:2px solid #d9b4f1;outline-offset:4px}
