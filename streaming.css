@@ -372,3 +372,74 @@ html,body{min-height:100%;background:#0b0811!important;color:#f5eff9!important}b
 .dashboard-card{position:relative!important;display:flex!important;flex-direction:column!important;min-height:180px!important;padding:22px!important;border:1px solid #cdaee72e!important;border-radius:9px!important;background:linear-gradient(145deg,#1b1424,#120d19)!important;color:#fff!important;text-decoration:none!important;overflow:hidden!important;transition:transform .2s,border-color .2s!important}.dashboard-card:hover{transform:translateY(-4px)!important;border-color:#a77acb!important}.dashboard-number{position:absolute!important;right:17px!important;top:15px!important;color:#74617f!important;font:italic 16px "Cormorant Garamond",serif!important}.dashboard-icon{color:#bd91df!important;font:32px "Cormorant Garamond",serif!important}.dashboard-card strong{margin-top:15px!important;color:#f7f0fb!important;font:600 20px "Cormorant Garamond",serif!important}.dashboard-card small{margin-top:5px!important;color:#a99ab3!important;font:11px/1.5 "DM Sans",sans-serif!important}.dashboard-card b{margin-top:auto!important;padding-top:18px!important;color:#c59be5!important;font:700 8px "DM Sans",sans-serif!important;letter-spacing:.14em!important}
 .subpage-heading{max-width:1100px!important;margin:0 auto!important;padding:55px 35px 12px!important}.subpage-heading h1{font-size:clamp(42px,5vw,64px)!important}.subpage-heading>p:last-child{max-width:620px!important}.app-main .intro,.app-main .special-gallery,.app-main .chapter,.app-main .family-section,.app-main .memorial,.app-main .interlude,.app-main .letter,.app-main .keepsake-section,.app-main .game-section{margin-top:26px!important;margin-bottom:50px!important}.app-main .chapter{background:#17111e!important;border-color:#cdaee72e!important;box-shadow:0 20px 50px #0005!important}.app-main .story-text,.app-main .story-text p,.app-main .intro-text{color:#d4c8dc!important}.app-main .chapter-heading h2,.app-main .intro h2,.app-main .family-section h2,.app-main .letter h2,.app-main .memorial h2,.app-main .game-heading h2{color:#f4edf8!important}.app-main .family-section,.app-main .letter,.app-main .keepsake-section,.app-main .memorial,.app-main .interlude{background:linear-gradient(145deg,#1b1423,#120d18)!important;border-color:#cdaee72e!important}.app-main .family-intro,.app-main .letter>p,.app-main .memorial>p:not(.eyebrow),.app-main .interlude p,.app-main .keepsake-heading>p:last-child{color:#c8bacf!important}
 @media(max-width:850px){body{padding-left:0!important}.app-topbar{height:60px!important;padding:0 16px!important}.sidebar-toggle{display:grid!important;place-items:center!important;width:38px!important;height:38px!important;border:1px solid #cdaee72e!important;border-radius:6px!important;background:#1b1424!important;color:#eee!important;font-size:18px!important}.app-brand{width:150px!important}.app-brand img{width:130px!important}.side-nav{transform:translateX(-102%)!important;transition:transform .25s ease!important;width:min(82vw,290px)!important}body.sidebar-open .side-nav{transform:translateX(0)!important}.sidebar-backdrop{display:block!important;position:fixed!important;z-index:145!important;inset:0!important;background:#050308b8!important;opacity:0!important;pointer-events:none!important;transition:opacity .25s!important;border:0!important}body.sidebar-open .sidebar-backdrop{opacity:1!important;pointer-events:auto!important}.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.home-hero{min-height:330px!important;padding:28px 22px!important}.subpage-heading{padding:38px 20px 5px!important}.app-footer{padding:18px 15px!important;font-size:7px!important}}@media(max-width:520px){.dashboard-grid{grid-template-columns:1fr!important}.dashboard-card{min-height:155px!important}.home-hero{min-height:310px!important;background-position:55% center!important}.home-hero-content h1{font-size:52px!important}.app-topbar-note{display:none!important}}
+
+
+/* HOME — streaming layout with a permanent left navigation */
+.home-hero{
+  position:relative!important;isolation:isolate!important;
+  min-height:clamp(390px,42vw,570px)!important;height:clamp(390px,42vw,570px)!important;
+  display:flex!important;align-items:center!important;
+  padding:clamp(34px,5vw,76px) clamp(26px,5vw,74px)!important;
+  overflow:hidden!important;
+  background-image:url("./assets/familia-ilustrada.jpg")!important;
+  background-size:cover!important;background-position:center 38%!important;
+}
+.home-hero:before{content:""!important;position:absolute!important;z-index:-1!important;inset:0!important;background:linear-gradient(90deg,rgba(7,5,12,.94) 0%,rgba(7,5,12,.75) 34%,rgba(7,5,12,.2) 72%,rgba(7,5,12,.05) 100%),linear-gradient(0deg,#0b0811 0%,transparent 23%)!important}
+.home-hero-shade{display:none!important}
+.home-hero-content{position:relative!important;z-index:2!important;width:min(620px,70%)!important;max-width:620px!important}
+.home-hero-content .streaming-kicker{margin:0 0 15px!important;color:#d9b9f2!important;font:700 9px "DM Sans",sans-serif!important;letter-spacing:.2em!important}
+.home-hero-content h1{margin:0 0 16px!important;color:#fff!important;font:500 clamp(54px,7vw,88px)/.92 "Cormorant Garamond",serif!important;letter-spacing:-.045em!important;text-shadow:0 5px 30px #0008!important}
+.home-hero-content>p:not(.streaming-kicker){max-width:470px!important;margin:0!important;color:#e5dce9!important;font:14px/1.75 "DM Sans",sans-serif!important;text-shadow:0 2px 12px #000!important}
+.home-hero-actions{display:flex!important;align-items:center!important;gap:11px!important;flex-wrap:wrap!important;margin-top:23px!important}
+.home-hero-cta{display:inline-flex!important;align-items:center!important;gap:10px!important;margin:0!important;padding:13px 19px!important;border-radius:5px!important;background:#f6f0fa!important;color:#21162a!important;text-decoration:none!important;font:700 11px "DM Sans",sans-serif!important;box-shadow:0 8px 24px #0004!important}
+.home-hero-secondary{display:inline-flex!important;align-items:center!important;padding:12px 18px!important;border:1px solid #ffffff66!important;border-radius:5px!important;background:#160f20a8!important;color:#fff!important;font:600 11px "DM Sans",sans-serif!important}
+.home-hero-caption{position:absolute!important;right:30px!important;bottom:22px!important;color:#e4d7eb!important;font:700 8px "DM Sans",sans-serif!important;letter-spacing:.2em!important}
+.home-hero-caption i{padding:0 7px!important;color:#c9a1e7!important;font-style:normal!important}
+.home-dashboard{max-width:none!important;margin:0!important;padding:30px clamp(22px,3vw,46px) 52px!important}
+.streaming-shelf-heading{display:flex!important;align-items:end!important;justify-content:space-between!important;gap:18px!important;margin:0 0 18px!important}
+.streaming-shelf-heading .eyebrow{margin:0 0 5px!important;color:#b895d2!important;font-size:8px!important}
+.streaming-shelf-heading h2{margin:0!important;color:#f7f1fa!important;font:500 clamp(28px,3.2vw,39px) "Cormorant Garamond",serif!important}
+.streaming-shelf-heading>div:first-child>p:last-child{margin:4px 0 0!important;color:#a99ab3!important;font:11px "DM Sans",sans-serif!important}
+.shelf-controls{display:flex!important;gap:7px!important}
+.home-shelf-arrow{display:grid!important;place-items:center!important;width:34px!important;height:34px!important;border:1px solid #ffffff30!important;border-radius:50%!important;background:#1b1424!important;color:#f7f0fb!important;font:26px/1 "DM Sans",sans-serif!important;cursor:pointer!important}
+.home-shelf-arrow:hover{background:#392747!important;border-color:#c29bdf!important}
+.home-card-rail{display:flex!important;gap:13px!important;overflow-x:auto!important;overflow-y:hidden!important;padding:3px 2px 14px!important;scroll-snap-type:x mandatory!important;scrollbar-width:thin!important;scrollbar-color:#76558a transparent!important}
+.home-feature-card{position:relative!important;isolation:isolate!important;display:flex!important;flex:0 0 clamp(190px,19vw,248px)!important;flex-direction:column!important;justify-content:flex-end!important;min-height:clamp(230px,22vw,285px)!important;padding:17px!important;overflow:hidden!important;border:1px solid #ffffff27!important;border-radius:9px!important;background:#201629!important;color:#fff!important;scroll-snap-align:start!important;transition:transform .22s,border-color .22s!important}
+.home-feature-card img{position:absolute!important;z-index:-2!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;transition:transform .5s!important}
+.home-feature-card:before{content:""!important;position:absolute!important;z-index:-1!important;inset:0!important;background:linear-gradient(180deg,#09060b00 20%,#09060b25 48%,#09060bf2 100%)!important}
+.home-feature-card:hover{transform:translateY(-4px)!important;border-color:#c7a1e8!important}
+.home-feature-card:hover img{transform:scale(1.06)!important}
+.home-feature-card small{margin-bottom:auto!important;color:#f0ddff!important;font:700 8px "DM Sans",sans-serif!important;letter-spacing:.13em!important;text-shadow:0 2px 10px #000!important}
+.home-feature-card strong{margin-top:50px!important;color:#fff!important;font:600 22px "Cormorant Garamond",serif!important;text-shadow:0 2px 12px #000!important}
+.home-feature-card em{margin-top:4px!important;color:#e1d5e8!important;font:500 10px "DM Sans",sans-serif!important;font-style:normal!important;text-shadow:0 2px 9px #000!important}
+.home-continue{display:flex!important;align-items:end!important;justify-content:space-between!important;gap:18px!important;margin:22px 0 12px!important;padding-top:20px!important;border-top:1px solid #ffffff19!important}
+.home-continue .eyebrow{margin:0 0 4px!important;color:#aa88c5!important;font-size:8px!important}
+.home-continue h3{margin:0!important;color:#f5eef8!important;font:500 24px "Cormorant Garamond",serif!important}
+.home-continue>a{color:#c9a3e6!important;font:700 9px "DM Sans",sans-serif!important;letter-spacing:.08em!important}
+.home-memory-rail{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+.home-memory-rail a{position:relative!important;display:block!important;height:clamp(115px,13vw,165px)!important;overflow:hidden!important;border:1px solid #ffffff20!important;border-radius:7px!important;background:#211629!important}
+.home-memory-rail img{width:100%!important;height:100%!important;object-fit:cover!important;opacity:.82!important;transition:transform .4s,opacity .3s!important}
+.home-memory-rail a:after{content:""!important;position:absolute!important;inset:35% 0 0!important;background:linear-gradient(0deg,#0b0811e8,transparent)!important}
+.home-memory-rail a span{position:absolute!important;z-index:2!important;left:13px!important;bottom:12px!important;color:#fff!important;font:600 14px "Cormorant Garamond",serif!important}
+.home-memory-rail a:hover img{transform:scale(1.05)!important;opacity:1!important}
+@media(max-width:850px){
+ .home-hero{min-height:360px!important;height:360px!important;padding:28px 22px!important;background-position:55% center!important}
+ .home-hero-content{width:min(100%,520px)!important}
+ .home-hero-content h1{font-size:58px!important}
+ .home-card-rail{gap:10px!important}
+ .home-feature-card{flex-basis:205px!important;min-height:235px!important}
+}
+@media(max-width:520px){
+ .home-hero{min-height:340px!important;height:340px!important;padding:24px 18px!important}
+ .home-hero-content h1{font-size:50px!important}
+ .home-hero-content>p:not(.streaming-kicker){font-size:12px!important;max-width:320px!important}
+ .home-hero-caption{right:15px!important;bottom:13px!important;font-size:7px!important}
+ .home-dashboard{padding:24px 14px 40px!important}
+ .home-feature-card{flex-basis:174px!important;min-height:205px!important;padding:13px!important}
+ .home-feature-card strong{font-size:19px!important}
+ .home-continue{align-items:flex-start!important;flex-direction:column!important}
+ .home-continue h3{font-size:21px!important}
+ .home-memory-rail{grid-template-columns:1fr!important}
+ .home-memory-rail a{height:150px!important}
+}
+@media(prefers-reduced-motion:reduce){.home-feature-card,.home-feature-card img,.home-memory-rail img{transition:none!important}}
