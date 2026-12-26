@@ -517,3 +517,30 @@ html,body{min-height:100%;background:#0b0811!important;color:#f5eff9!important}b
  .app-main>.intro h2{font-size:clamp(32px,9vw,44px)!important}
  .app-main>.story-section{width:calc(100% - 22px)!important;margin:22px auto!important;padding:26px 18px!important}
 }
+
+/* HARD RESET FOR HISTORIA.HTML — scoped layout, no inherited hero/banner rules */
+body.story-subpage .app-main{display:block!important;width:auto!important;min-width:0!important;margin-left:0!important;padding:0!important;overflow:clip!important}
+body.story-subpage .app-main>.subpage-heading{display:block!important;position:relative!important;box-sizing:border-box!important;width:min(100% - 48px,1120px)!important;max-width:1120px!important;margin:0 auto!important;padding:46px 24px 10px!important}
+body.story-subpage .app-main>.subpage-heading h1{font-size:clamp(42px,5vw,66px)!important;line-height:1.04!important;margin:0 0 12px!important}
+body.story-subpage .app-main>.subpage-heading>p:last-child{margin:0!important}
+body.story-subpage .app-main>section.intro{display:block!important;position:relative!important;box-sizing:border-box!important;width:min(100% - 48px,1000px)!important;max-width:1000px!important;margin:0 auto!important;padding:44px 28px 30px!important;text-align:center!important}
+body.story-subpage .app-main>section.intro:before{top:20px!important;left:12px!important}
+body.story-subpage .app-main>section.intro:after{right:12px!important;bottom:12px!important}
+body.story-subpage .app-main>section.intro h2{max-width:900px!important;margin:0 auto 20px!important;font-size:clamp(34px,4.4vw,56px)!important;line-height:1.12!important}
+body.story-subpage .app-main>section.intro .intro-text{max-width:680px!important;margin:0 auto!important;font-size:15px!important;line-height:1.75!important}
+body.story-subpage .app-main>section.intro .divider-heart{margin:20px auto 0!important}
+body.story-subpage .app-main>section.story-section{display:block!important;position:relative!important;box-sizing:border-box!important;width:min(100% - 48px,1120px)!important;max-width:1120px!important;margin:26px auto!important;padding:clamp(28px,4vw,54px)!important}
+body.story-subpage .app-main>section.story-section .chapter-heading{display:block!important;margin:0 0 26px!important;padding:0 0 20px!important}
+body.story-subpage .app-main>section.story-section .chapter-layout{display:grid!important;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr)!important;gap:clamp(24px,4vw,54px)!important;align-items:start!important}
+body.story-subpage .app-main>section.story-section .chapter-illustration{position:static!important;top:auto!important;width:100%!important;max-width:360px!important;margin:0 auto!important}
+body.story-subpage .app-main>section.story-section .story-text{min-width:0!important;width:100%!important;max-width:none!important;margin:0!important;font-size:14px!important;line-height:1.85!important}
+body.story-subpage .app-main>section.story-section .story-text p{margin:0 0 1.15em!important}
+@media(max-width:850px){
+ body.story-subpage .app-main>section.story-section .chapter-layout{grid-template-columns:minmax(0,1fr)!important}
+ body.story-subpage .app-main>section.story-section .chapter-illustration{max-width:420px!important}
+}
+@media(max-width:700px){
+ body.story-subpage .app-main>.subpage-heading{width:calc(100% - 28px)!important;padding:30px 10px 8px!important}
+ body.story-subpage .app-main>section.intro{width:calc(100% - 28px)!important;padding:32px 10px 24px!important}
+ body.story-subpage .app-main>section.story-section{width:calc(100% - 20px)!important;margin:18px auto!important;padding:25px 16px!important}
+}
