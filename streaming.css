@@ -202,3 +202,45 @@ body{background:#09070d!important;color:#f7f2fa!important}
  .contents-list{grid-template-columns:1fr 1fr!important}
  .contents-list a{min-height:138px!important}
 }
+
+
+/* CATALOG 2.0 — image-led editorial cards */
+.contents{position:relative!important}
+.contents-heading{display:flex!important;align-items:end!important;justify-content:space-between!important;gap:24px!important;flex-wrap:wrap!important}
+.contents-heading h2{margin-bottom:7px!important}
+.contents-heading>p:last-child{max-width:360px!important;margin:0 0 9px!important;text-align:right!important}
+.contents-list a{isolation:isolate!important;min-height:clamp(190px,19vw,270px)!important;padding:18px!important;background:#211a29!important}
+.contents-list a .catalog-image{position:absolute!important;z-index:-2!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;opacity:.67!important;transform:scale(1.01)!important;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .3s ease!important}
+.contents-list a:before{z-index:-1!important;inset:0!important;background:linear-gradient(180deg,rgba(9,7,13,.1) 0%,rgba(9,7,13,.18) 34%,rgba(9,7,13,.94) 100%)!important}
+.contents-list a:after{z-index:0!important;right:16px!important;top:17px!important;color:#fff9!important;text-shadow:0 2px 12px #000!important}
+.contents-list a:hover .catalog-image{transform:scale(1.07)!important;opacity:.86!important}
+.contents-list a>span{position:relative!important;z-index:2!important;margin-bottom:auto!important;align-self:flex-start!important;background:rgba(15,10,20,.7)!important;border:1px solid #ffffff30!important;backdrop-filter:blur(8px)!important;color:#f1ddff!important}
+.contents-list a strong{position:relative!important;z-index:2!important;font-size:clamp(16px,1.35vw,20px)!important;text-shadow:0 2px 12px #000!important}
+.contents-list a i{position:relative!important;z-index:2!important;color:#e1d8e7!important;text-shadow:0 2px 9px #000!important}
+.streaming-meta{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:9px!important}
+.streaming-meta .meta-dot{color:#b993e8!important}
+.streaming-kicker .original-mark{color:#d4b2f2!important;margin-right:5px!important}
+.game-topline{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:16px!important;margin:0 0 14px!important}
+.game-status{display:inline-flex!important;align-items:center!important;gap:9px!important;color:#b9adbf!important;font:700 10px "DM Sans",sans-serif!important;letter-spacing:.16em!important}
+.game-status i{width:7px!important;height:7px!important;border-radius:50%!important;background:#a8d8ad!important;box-shadow:0 0 12px #a8d8ad88!important}
+.game-topline>a{color:#d7b8f0!important;font:600 12px "DM Sans",sans-serif!important;text-decoration:none!important;border-bottom:1px solid #d7b8f055!important;padding-bottom:4px!important}
+.game-topline>a:hover{color:#fff!important;border-color:#fff!important}
+.topbar nav a[aria-current="location"]{color:#fff!important;position:relative!important}
+.topbar nav a[aria-current="location"]:after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:2px;background:#c7a3e8!important;border-radius:3px}
+.reading-progress{z-index:80!important;height:2px!important;background:#ffffff0b!important}
+#readingProgress{background:linear-gradient(90deg,#9d76bd,#e2c6f5)!important;box-shadow:0 0 10px #c5a0e866!important}
+@media(max-width:980px){
+ .contents-heading{display:block!important}
+ .contents-heading>p:last-child{text-align:left!important;margin-top:8px!important}
+ .contents-list a{min-height:190px!important}
+}
+@media(max-width:700px){
+ .contents-list a{min-height:154px!important;padding:12px!important}
+ .contents-list a .catalog-image{opacity:.72!important}
+ .contents-list a:after{right:10px!important;top:14px!important}
+ .contents-list a strong{font-size:14px!important}
+ .contents-list a i{font-size:9px!important}
+ .game-topline{align-items:flex-start!important;flex-direction:column!important;gap:10px!important}
+ .game-topline>a{font-size:11px!important}
+ .topbar nav a[aria-current="location"]:after{bottom:-5px!important}
+}
