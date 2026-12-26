@@ -244,3 +244,14 @@ body{background:#09070d!important;color:#f7f2fa!important}
  .game-topline>a{font-size:11px!important}
  .topbar nav a[aria-current="location"]:after{bottom:-5px!important}
 }
+
+
+/* Desktop hero grid — stronger than legacy storybook layout rules */
+html body main .hero.hero-image-cover{display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr)!important;align-items:center!important}
+html body main .hero.hero-image-cover .storybook-spread{grid-column:2!important;grid-row:1!important;width:100%!important;max-width:760px!important}
+html body main .hero.hero-image-cover .streaming-feature-copy{grid-column:1!important;grid-row:1!important}
+@media(max-width:980px){
+ html body main .hero.hero-image-cover{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+ html body main .hero.hero-image-cover .storybook-spread{grid-column:1!important;grid-row:1!important;max-width:760px!important;margin:auto!important}
+ html body main .hero.hero-image-cover .streaming-feature-copy{grid-column:1!important;grid-row:2!important}
+}
