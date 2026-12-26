@@ -484,3 +484,36 @@ html,body{min-height:100%;background:#0b0811!important;color:#f5eff9!important}b
  .home-hero-actions{gap:8px!important;margin-top:19px!important}
  .home-hero-cta,.home-hero-secondary{min-height:40px!important;padding:0 13px!important;font-size:10px!important}
 }
+
+/* FIX: subpages — remove inherited oversized intro spacing and decorative collisions */
+.app-main{min-width:0;max-width:100%;overflow:hidden}
+.subpage-heading{width:min(calc(100% - 64px),1120px);margin:0 auto;padding:48px 30px 12px;box-sizing:border-box}
+.subpage-heading .eyebrow{margin:0 0 14px}
+.subpage-heading h1{margin:0 0 12px;font:500 clamp(42px,5vw,68px)/1.02 "Cormorant Garamond",serif;letter-spacing:-.04em;color:#f7f1fb}
+.subpage-heading h1 em{color:#c6a8e8}
+.subpage-heading>p:last-child{margin:0;color:#b4a8bd;font-size:14px;line-height:1.65}
+.app-main>.intro.section-shell{box-sizing:border-box;width:min(calc(100% - 64px),1040px)!important;max-width:1040px!important;margin:0 auto!important;padding:54px 34px 34px!important;text-align:center!important}
+.app-main>.intro:before{top:34px!important;left:4%!important;font-size:23px!important;opacity:.45}
+.app-main>.intro:after{right:4%!important;bottom:28px!important;font-size:23px!important;opacity:.45}
+.app-main>.intro h2{max-width:900px;margin:0 auto 22px!important;font-size:clamp(36px,4.4vw,58px)!important;line-height:1.12!important}
+.app-main>.intro .intro-text{max-width:700px;margin:0 auto!important;font-size:15px!important;line-height:1.8!important}
+.app-main>.intro .divider-heart{margin:24px auto 0!important}
+.app-main>.story-section{box-sizing:border-box;margin:38px auto!important;padding:clamp(30px,4vw,58px)!important}
+.app-main>.story-section .chapter-heading{margin:0 0 28px!important;padding:0 0 20px!important}
+.app-main>.story-section .chapter-layout{display:grid!important;grid-template-columns:minmax(220px,.78fr) minmax(0,1.22fr)!important;gap:clamp(28px,4vw,64px)!important;align-items:start!important}
+.app-main>.story-section .chapter-illustration{position:relative!important;top:auto!important;width:100%;max-width:390px!important;margin:0 auto!important}
+.app-main>.story-section .story-text{width:100%;max-width:760px!important;margin:0!important;min-width:0}
+@media(max-width:900px){
+ .subpage-heading{width:calc(100% - 36px);padding:38px 18px 8px}
+ .app-main>.intro.section-shell{width:calc(100% - 36px)!important;padding:42px 18px 28px!important}
+ .app-main>.story-section .chapter-layout{grid-template-columns:minmax(0,1fr)!important;gap:26px!important}
+ .app-main>.story-section .chapter-illustration{position:relative!important;max-width:min(100%,440px)!important}
+}
+@media(max-width:700px){
+ .subpage-heading{padding-top:28px}
+ .app-main>.intro.section-shell{padding:34px 10px 22px!important}
+ .app-main>.intro:before{top:12px!important;left:0!important}
+ .app-main>.intro:after{bottom:8px!important;right:0!important}
+ .app-main>.intro h2{font-size:clamp(32px,9vw,44px)!important}
+ .app-main>.story-section{width:calc(100% - 22px)!important;margin:22px auto!important;padding:26px 18px!important}
+}
