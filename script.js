@@ -101,6 +101,21 @@
     }, { once: true });
   });
 
+  const galleryDialog = document.getElementById('galleryLightbox');
+  const galleryImage = document.getElementById('galleryLightboxImage');
+  document.querySelectorAll('.gallery-item').forEach(item => {
+    item.addEventListener('click', () => {
+      if (!galleryDialog || !galleryImage) return;
+      galleryImage.src = item.dataset.gallerySrc || '';
+      galleryImage.alt = item.dataset.galleryAlt || 'Imagen de nuestra galería';
+      if (typeof galleryDialog.showModal === 'function') galleryDialog.showModal();
+    });
+  });
+  galleryDialog?.querySelector('.gallery-lightbox-close')?.addEventListener('click', () => galleryDialog.close());
+  galleryDialog?.addEventListener('click', event => {
+    if (event.target === galleryDialog) galleryDialog.close();
+  });
+
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
       const visible = entries
